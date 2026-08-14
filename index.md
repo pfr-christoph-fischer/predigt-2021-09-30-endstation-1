@@ -9,7 +9,7 @@ series: Trinitatiszeit 2021
 summary: "Hagar hat nichts mehr, hat alles verloren. Endstation. Reden vom Glaube, der die Welt überwunden hat, klingt wie Hohn in ihren Ohren. Aber Gott hat Hagar nicht aufgegeben. [Gekürzte Version für das Seniorenzentrum Augustenhilfe]"
 source: pfarrplaner
 source_id: "201@www.pfarrplaner.de"
-cover: cover.jpg
+cover: endstation-1.jpg
 cover_alt: "Titelbild zur Predigt \"Endstation\"."
 legacy_id: 201
 events:
